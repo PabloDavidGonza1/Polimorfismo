@@ -6,13 +6,16 @@ import Ejercicio1.Animal;
 import Ejercicio2.rectangulo;
 import Ejercicio3.Empleado;
 import Ejercicio3.Vendedor;
+import Ejercicio4.Cuenta;
+import Ejercicio4.CuentaAhorro;
 
 public class Main {
 
 	public static void main(String[] args) {
 		//Ejercicio1();
 		//Ejercicio2();
-		Ejercicio3();
+		//Ejercicio3();
+		Ejercicio4();
 	}
 	
 	
@@ -39,6 +42,10 @@ public class Main {
 		
 	}
 	public static void Ejercicio4() {
+		
+		Cuenta cuenta = new CuentaAhorro(2000.00);
+		
+		cuenta.depositar(100.00);
 		
 	}
 	public static void Ejercicio5() {
