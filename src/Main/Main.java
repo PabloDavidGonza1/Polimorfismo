@@ -4,12 +4,15 @@ import Ejercicio1.Perro;
 import Ejercicio2.Figura;
 import Ejercicio1.Animal;
 import Ejercicio2.rectangulo;
+import Ejercicio3.Empleado;
+import Ejercicio3.Vendedor;
 
 public class Main {
 
 	public static void main(String[] args) {
 		//Ejercicio1();
-		Ejercicio2();
+		//Ejercicio2();
+		Ejercicio3();
 	}
 	
 	
@@ -29,6 +32,10 @@ public class Main {
 	}
 	
 	public static void Ejercicio3() {
+		Empleado emp = new Vendedor("Pablo gonzalez", 1500.50);
+		
+		 emp.resumen();
+		
 		
 	}
 	public static void Ejercicio4() {
