@@ -106,3 +106,29 @@ public class Main {
 
 
 }
+
+/*
+En estos ejercicios usé herencia creando clases hijas que vienen de una clase base. 
+También sobrescribí métodos para que cada clase hiciera algo diferente. 
+Usé polimorfismo al crear objetos de las clases hijas pero usando el tipo de la clase padre. 
+Las pruebas las hice en el main ejecutando los métodos para ver que todo funcionara bien.
+*/
+
+/*
+Sobrescribí los siguientes métodos en cada ejercicio:
+- hacerSonido() en Perro
+- area() en Rectangulo
+- resumen() en Vendedor
+- depositar() en CuentaAhorro
+- moverse() en Avion
+
+En todos los casos usé @Override para cambiar el comportamiento del método original de la clase padre.
+*/
+
+/*
+Los casos de prueba los hice en el main creando objetos de las clases hijas 
+pero usando referencias de tipo de la clase padre (polimorfismo). 
+
+Luego llamé a los métodos para verificar que se ejecutara la versión sobrescrita. 
+Por ejemplo: crear un Perro como Animal o un Avion como Transporte y ver que el método cambiado funcionara correctamente.
+*/
