@@ -10,6 +10,10 @@ import Ejercicio4.Cuenta;
 import Ejercicio4.CuentaAhorro;
 import Ejercicio5.Avion;
 import Ejercicio5.Transporte;
+import Ejercicio6.Estudiante;
+import Ejercicio6.Persona;
+import Ejercicio7.Motocicleta;
+import Ejercicio7.Vehiculo;
 
 public class Main {
 
@@ -18,7 +22,9 @@ public class Main {
 		//Ejercicio2();
 		//Ejercicio3();
 		//Ejercicio4();
-		Ejercicio5();
+		//Ejercicio5();
+		//Ejercicio6();
+		Ejercicio7();
 	}
 	
 	
@@ -54,14 +60,19 @@ public class Main {
 	public static void Ejercicio5() {
 	
 		Transporte t = new Avion();
-		
 		t.moverse();
 	}
 	public static void Ejercicio6() {
+		
+		Persona per = new Estudiante("0905-25-14306", "Ingenieria en sistemas");
+		
+		per.presentarse();
 	
 	}
 	public static void Ejercicio7() {
+	Vehiculo vehiculo = new Motocicleta();
 	
+	vehiculo.encender();
 	}
 	public static void Ejercicio8() {
 	
