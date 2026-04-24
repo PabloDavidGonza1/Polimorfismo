@@ -1,6 +1,8 @@
 package Main;
 
 import Ejercicio1.Perro;
+import Ejercicio10.Trabajador;
+import Ejercicio10.TrabajadorPorHora;
 import Ejercicio2.Figura;
 import Ejercicio1.Animal;
 import Ejercicio2.rectangulo;
@@ -30,7 +32,8 @@ public class Main {
 		//Ejercicio6();
 		//Ejercicio7();
 		//Ejercicio8();
-		Ejercicio9();
+		//Ejercicio9();
+		Ejercicio10();
 	}
 	
 	
@@ -91,7 +94,12 @@ public class Main {
 	
 	ins.tocar();
 	}
+	
 	public static void Ejercicio10() {
+		
+		Trabajador t1 = new TrabajadorPorHora(8, 90.00);
+		
+		t1.calcularPago();
 		
 	}
 
