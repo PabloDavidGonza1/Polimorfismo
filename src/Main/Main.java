@@ -16,6 +16,8 @@ import Ejercicio7.Motocicleta;
 import Ejercicio7.Vehiculo;
 import Ejercicio8.Producto;
 import Ejercicio8.ProductoDigital;
+import Ejericico9.Guitarra;
+import Ejericico9.Instrumento;
 
 public class Main {
 
@@ -27,7 +29,8 @@ public class Main {
 		//Ejercicio5();
 		//Ejercicio6();
 		//Ejercicio7();
-		Ejercicio8();
+		//Ejercicio8();
+		Ejercicio9();
 	}
 	
 	
@@ -84,7 +87,9 @@ public class Main {
 	
 	}
 	public static void Ejercicio9() {
+	Instrumento ins = new Guitarra();
 	
+	ins.tocar();
 	}
 	public static void Ejercicio10() {
 		
