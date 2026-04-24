@@ -8,6 +8,8 @@ import Ejercicio3.Empleado;
 import Ejercicio3.Vendedor;
 import Ejercicio4.Cuenta;
 import Ejercicio4.CuentaAhorro;
+import Ejercicio5.Avion;
+import Ejercicio5.Transporte;
 
 public class Main {
 
@@ -15,7 +17,8 @@ public class Main {
 		//Ejercicio1();
 		//Ejercicio2();
 		//Ejercicio3();
-		Ejercicio4();
+		//Ejercicio4();
+		Ejercicio5();
 	}
 	
 	
@@ -50,6 +53,9 @@ public class Main {
 	}
 	public static void Ejercicio5() {
 	
+		Transporte t = new Avion();
+		
+		t.moverse();
 	}
 	public static void Ejercicio6() {
 	
