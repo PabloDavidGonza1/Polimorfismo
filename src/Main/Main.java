@@ -14,6 +14,8 @@ import Ejercicio6.Estudiante;
 import Ejercicio6.Persona;
 import Ejercicio7.Motocicleta;
 import Ejercicio7.Vehiculo;
+import Ejercicio8.Producto;
+import Ejercicio8.ProductoDigital;
 
 public class Main {
 
@@ -24,7 +26,8 @@ public class Main {
 		//Ejercicio4();
 		//Ejercicio5();
 		//Ejercicio6();
-		Ejercicio7();
+		//Ejercicio7();
+		Ejercicio8();
 	}
 	
 	
@@ -75,6 +78,9 @@ public class Main {
 	vehiculo.encender();
 	}
 	public static void Ejercicio8() {
+		Producto p1 = new ProductoDigital("Licencia de office", 450.00, "1 año");
+		
+		p1.mostrarDescripcion();
 	
 	}
 	public static void Ejercicio9() {
